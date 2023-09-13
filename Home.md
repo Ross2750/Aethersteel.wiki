@@ -1,6 +1,6 @@
 **[!] This wiki is work in progress**
 # Welcome to the Aethersteel wiki!
-![image](https://github.com/Ross2750/Aethersteel/assets/122451270/ae3501c0-fa02-43d1-b414-2b186ea73e3f)
+![image](https://i.imgur.com/pTY3IR2.png)
 
 Here you can find documentation about the mod which includes block info, item info, crafting recipes, and more.
 
