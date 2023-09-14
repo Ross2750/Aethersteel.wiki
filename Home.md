@@ -4,7 +4,16 @@
 
 Here you can find documentation about the mod which includes block info, item info, crafting recipes, and more.
 
-# Table of contents
-- [**Blocks**](https://github.com/Ross2750/Aethersteel/wiki/Blocks)
-- [**Crafting Recipes**](https://github.com/Ross2750/Aethersteel/wiki/Crafting-Recipes)
-- [**Items**](https://github.com/Ross2750/Aethersteel/wiki/Items)
+### Blocks
+<details><summary>Suspicious Stone Blocks</summary>
+
+![2023-09-14_22 01 59](https://github.com/Ross2750/Aethersteel/assets/122451270/73485fac-67af-436e-986c-f1e878252a04)
+
+This block drops random items when you mine it
+
+List of items drop on Suspicious Blocks:
+| Item  | Chance to drop |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+</details>
