@@ -14,6 +14,8 @@ This block drops random items when you mine it
 List of items drop on Suspicious Blocks:
 | Item  | Chance to drop |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Coal  | 100%  |
+| Bone  | 95%  |
+| Bone  | 95%  |
+| Aethersteel Upgrade Template [[!]](# "Suspicious Aetherslate Only") | 3% |
 </details>
