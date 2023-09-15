@@ -34,5 +34,5 @@ List of items drop on Suspicious Blocks:
 - Golden Apple
 - Thing Banner Pattern
 - Totem of Undying
-- Aethersteel Upgrade Template [[!]](§ "1.19.4+ and Only drops on Suspicious Aetherslate")
+- Aethersteel Upgrade Template [[!]](§ "1.19.4+ and only drops on Suspicious Aetherslate")
 </details>
