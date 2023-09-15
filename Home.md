@@ -7,7 +7,7 @@ Here you can find about the mod which includes block info, item info, crafting r
 ### Blocks
 <details><summary>Suspicious Stone Blocks</summary>
 
-![2023-09-14_22 01 59](https://github.com/Ross2750/Aethersteel/assets/122451270/73485fac-67af-436e-986c-f1e878252a04)
+![2023-09-15_18 19 47](https://github.com/Ross2750/Aethersteel/assets/122451270/1582a1ee-32c4-44a6-99dc-be646003d326)
 
 You can find this block underground on Y -1 to Y -63
 
