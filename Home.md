@@ -17,6 +17,6 @@
 - Suspicious Aetherslate, Deepslate, and Stone - Can be found on y-1 to y-64, drops random items depending on the type of the stone and Suspicious Aetherslate have a chance to drop Aethersteel Upgrade Template.
 
 ## Compatible Mods
-[Iron Bookshelves](https://modrinth.com/mod/iron-bookshelves) - Can be used to craft Aethersteel Bookshelf and crafted with 4 Aethersteel Ingots and 1 Netherite Bookshelf.
+- [Iron Bookshelves](https://modrinth.com/mod/iron-bookshelves) - Can be used to craft Aethersteel Bookshelf and crafted with 4 Aethersteel Ingots and 1 Netherite Bookshelf.
 
-[Farmer's Delight](https://modrinth.com/mod/farmers-delight) - Can be used to upgrade Netherite Knife to Aethersteel Knife
+- [Farmer's Delight](https://modrinth.com/mod/farmers-delight) - Can be used to upgrade Netherite Knife to Aethersteel Knife
