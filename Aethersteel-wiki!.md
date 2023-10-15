@@ -1,4 +1,4 @@
-# Welcome to the Aethersteel wiki!
+# Welcome to Aethersteel wiki!
 ![image](https://i.imgur.com/IZgYyN1.png)
 
 ## Getting Started
