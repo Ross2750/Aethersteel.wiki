@@ -1,11 +1,10 @@
-**[!] This wiki is work in progress**
 # Welcome to the Aethersteel wiki!
 ![image](https://i.imgur.com/IZgYyN1.png)
 
 ## Getting Started
 1. Find Aetherslate Cave, Aetherslate Cave can be found on y-48 to y-64.
 2. Find Aethersteel Debris on Aetherslate cave and mine it using Netherite Pickaxe.
-3. Find Suspicious Aetherslate and mine it using Diamond or Netherite Pickaxe and Aethersteel Upgrade Template will randomly drop _(1.19.4 and above only)_. Aethersteel Upgrade Template can be duplicated by putting 7 Diamond, 1 Aetherslate, and 1 Aethersteel Upgrade Template
+3. Find Suspicious Aetherslate and mine it using Diamond or Netherite Pickaxe and Aethersteel Upgrade Template will randomly drop _(1.19.4 and above only)_. Aethersteel Upgrade Template can be duplicated by putting 7 Diamonds, 1 Aetherslate, and 1 Aethersteel Upgrade Template
 4. Smelt Aethersteel Debris and it will turn to Aethersteel Scrap.
 5. Craft Aethersteel with 4 Aethersteel Scrap and 4 Netherite Ingot.
 
